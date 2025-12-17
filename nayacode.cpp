@@ -21,26 +21,3 @@ long long calculateFactorial(int n) {
 
     return result;
 }
-
-int main() {
-    int number;
-
-    // Prompt the user for input
-    std::cout << "Enter a non-negative integer to find its factorial: ";
-    
-    // Read the input number
-    if (!(std::cin >> number)) {
-        std::cerr << "Invalid input. Please enter a valid integer." << std::endl;
-        return 1;
-    }
-
-    // Call the calculation function
-    long long factorial = calculateFactorial(number);
-
-    // Output the result (if no error occurred)
-    if (factorial != -1) {
-        std::cout << "The factorial of " << number << " is: " << factorial << std::endl;
-    }
-
-    return 0;
-}
